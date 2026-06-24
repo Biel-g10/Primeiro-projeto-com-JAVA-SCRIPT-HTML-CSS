@@ -74,10 +74,12 @@ button{
 
 button:hover{
     opacity: 0.8;
+    transform: translateY(-3px);
 }
 
 button:active{
     opacity: 0.6;
+    transform: scale(0.98);
 }
 
 section{
@@ -121,4 +123,8 @@ section{
     height: 62px;
     width: 62px;
     box-shadow: 5px 5px 12px #00000040;
+}
+
+.convert-button{
+    transition: 0.3s;
 }
